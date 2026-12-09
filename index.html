@@ -457,10 +457,10 @@
                     <div id="key-status" class="text-sm rounded-2xl px-4 py-3 bg-gray-100 dark:bg-white/5 text-gray-600 dark:text-gray-300">아직 키가 없습니다.</div>
                     <div class="flex flex-col sm:flex-row gap-3">
                         <input id="key-input" type="password" autocomplete="off" spellcheck="false" placeholder="AIza... 로 시작하는 키를 붙여넣기" class="flex-1 min-w-0 bg-gray-100 dark:bg-black/40 border border-gray-200 dark:border-white/10 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-nexus-cyan">
-                        <div class="flex gap-3">
-                            <button onclick="saveGeminiKey()" class="flex-1 sm:flex-none rounded-2xl bg-nexus-cyan text-black font-bold px-5 py-3 touch-target">저장</button>
-                            <button onclick="testGeminiKey()" class="flex-1 sm:flex-none rounded-2xl bg-black/5 dark:bg-white/10 font-bold px-5 py-3 touch-target">연결 확인</button>
-                            <button onclick="deleteGeminiKey()" class="flex-1 sm:flex-none rounded-2xl bg-red-500/10 text-red-500 font-bold px-5 py-3 touch-target">삭제</button>
+                        <div class="flex flex-wrap gap-3">
+                            <button onclick="saveGeminiKey()" class="flex-1 min-w-[88px] sm:flex-none rounded-2xl bg-nexus-cyan text-black font-bold px-4 py-3 touch-target">저장</button>
+                            <button onclick="testGeminiKey()" class="flex-1 min-w-[88px] sm:flex-none rounded-2xl bg-black/5 dark:bg-white/10 font-bold px-4 py-3 touch-target">연결 확인</button>
+                            <button onclick="deleteGeminiKey()" class="flex-1 min-w-[88px] sm:flex-none rounded-2xl bg-red-500/10 text-red-500 font-bold px-4 py-3 touch-target">삭제</button>
                         </div>
                     </div>
                     <p id="key-msg" class="text-sm text-nexus-cyan hidden"></p>
