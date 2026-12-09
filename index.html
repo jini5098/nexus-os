@@ -265,8 +265,8 @@
                 </div>
             </div>
             <div class="glass p-4 pb-8 flex items-center gap-4">
-                <input type="text" id="ai-input" placeholder="메시지를 입력하세요..." class="flex-1 bg-black/30 border border-white/20 rounded-full px-6 py-4 focus:outline-none focus:border-nexus-cyan" onkeypress="if(event.key === 'Enter') sendToGemini()">
-                <button onclick="sendToGemini()" class="w-14 h-14 rounded-full bg-nexus-cyan text-black flex items-center justify-center touch-target"><i class="ph-bold ph-paper-plane-tilt text-2xl"></i></button>
+                <input type="text" id="ai-input" placeholder="메시지를 입력하세요..." class="flex-1 min-w-0 bg-black/30 border border-white/20 rounded-full px-6 py-4 focus:outline-none focus:border-nexus-cyan" onkeypress="if(event.key === 'Enter') sendToGemini()">
+                <button onclick="sendToGemini()" class="w-14 h-14 shrink-0 rounded-full bg-nexus-cyan text-black flex items-center justify-center touch-target"><i class="ph-bold ph-paper-plane-tilt text-2xl"></i></button>
             </div>
         </div>
 
@@ -338,8 +338,8 @@
         <!-- 앱 5: Wiki (기존 유지, 터치 최적화) -->
         <div id="app-wiki" class="app-window flex flex-col">
              <div class="glass p-4 flex gap-2">
-                <input type="text" id="wiki-input" placeholder="위키백과 검색..." class="flex-1 bg-black/30 border border-white/20 rounded-xl px-4 py-3 focus:outline-none" onkeypress="if(event.key === 'Enter') searchWiki()">
-                <button onclick="searchWiki()" class="bg-nexus-cyan text-black px-6 rounded-xl font-bold touch-target">검색</button>
+                <input type="text" id="wiki-input" placeholder="위키백과 검색..." class="flex-1 min-w-0 bg-black/30 border border-white/20 rounded-xl px-4 py-3 focus:outline-none" onkeypress="if(event.key === 'Enter') searchWiki()">
+                <button onclick="searchWiki()" class="shrink-0 bg-nexus-cyan text-black px-6 py-3 rounded-xl font-bold touch-target">검색</button>
              </div>
              <div class="flex-1 overflow-y-auto p-6" id="wiki-result">
                  <div class="h-full flex flex-col items-center justify-center text-gray-500">
