@@ -144,93 +144,93 @@
     </div>
 
     <!-- 1. 바탕화면 (Home) -->
-    <main id="desktop" class="flex-1 relative w-full h-full p-6 sm:p-12 flex flex-col gap-8 overflow-hidden z-10">
+    <main id="desktop" class="flex-1 relative w-full h-full p-4 pb-20 sm:p-12 sm:pb-28 flex flex-col gap-5 sm:gap-8 overflow-y-auto z-10">
         <!-- 위젯 영역 -->
-        <div class="flex flex-wrap gap-6">
-            <div class="glass p-6 rounded-3xl w-64 flex flex-col justify-between shadow-xl">
+        <div class="flex flex-wrap gap-4 sm:gap-6">
+            <div class="glass p-4 sm:p-6 rounded-3xl w-full max-w-64 flex flex-col justify-between shadow-xl">
                 <p id="widget-date" class="text-sm opacity-70">로딩중...</p>
-                <h2 id="widget-time" class="text-5xl font-light tracking-tighter mt-2 mb-4">00:00</h2>
+                <h2 id="widget-time" class="text-4xl sm:text-5xl font-light tracking-tighter mt-1 mb-2 sm:mt-2 sm:mb-4">00:00</h2>
                 <p class="text-nexus-blue font-medium" id="welcome-text">환영합니다.</p>
             </div>
             
-            <div class="glass p-6 rounded-3xl w-64 flex items-center gap-4 shadow-xl touch-target" onclick="openApp('weather')">
-                <i class="ph-fill ph-sun-dim text-6xl text-yellow-400"></i>
+            <div class="glass p-4 sm:p-6 rounded-3xl w-full max-w-64 flex items-center gap-4 shadow-xl touch-target" onclick="openApp('weather')">
+                <i id="widget-weather-icon" class="ph-fill ph-sun-dim text-5xl sm:text-6xl text-yellow-400"></i>
                 <div>
-                    <h3 class="text-3xl font-bold">22°</h3>
-                    <p class="opacity-70 text-sm">서울, 맑음</p>
+                    <h3 id="widget-weather-temp" class="text-3xl font-bold">--°</h3>
+                    <p id="widget-weather-desc" class="opacity-70 text-sm">아산시 · 불러오는 중</p>
                 </div>
             </div>
         </div>
 
         <!-- 앱 그리드 -->
-        <div class="grid grid-cols-4 sm:grid-cols-5 md:grid-cols-6 lg:grid-cols-8 gap-x-4 gap-y-8 mt-8">
+        <div class="grid grid-cols-4 sm:grid-cols-5 md:grid-cols-6 lg:grid-cols-8 gap-x-4 gap-y-4 sm:gap-y-8 mt-4 sm:mt-8">
             <!-- App Icons -->
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('ai')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-gray-900 to-black border border-nexus-cyan flex items-center justify-center shadow-[0_0_15px_rgba(0,242,254,0.3)] group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('ai')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-gray-900 to-black border border-nexus-cyan flex items-center justify-center shadow-[0_0_15px_rgba(0,242,254,0.3)] group-hover:scale-105 transition-transform">
                     <i class="ph-fill ph-magic-wand text-3xl text-nexus-cyan"></i>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">NEXUS AI</span>
             </div>
 
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('music')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-rose-500 to-orange-400 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('music')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-rose-500 to-orange-400 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
                     <i class="ph-fill ph-music-notes text-3xl text-white"></i>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">음악</span>
             </div>
 
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('camera')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-gray-700 to-gray-500 border border-white/20 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('camera')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-gray-700 to-gray-500 border border-white/20 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
                     <i class="ph-fill ph-camera text-3xl text-white"></i>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">카메라</span>
             </div>
 
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('gallery')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-yellow-400 to-green-500 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('gallery')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-yellow-400 to-green-500 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
                     <i class="ph-fill ph-image text-3xl text-white"></i>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">갤러리</span>
             </div>
 
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('wiki')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('wiki')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
                     <i class="ph-fill ph-books text-3xl text-white"></i>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">백과사전</span>
             </div>
 
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('notes')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-yellow-200 to-yellow-400 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('notes')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-yellow-200 to-yellow-400 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
                     <i class="ph-fill ph-notepad text-3xl text-yellow-900"></i>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">메모장</span>
             </div>
 
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('calculator')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-orange-500 to-red-500 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('calculator')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-orange-500 to-red-500 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
                     <i class="ph-bold ph-calculator text-3xl text-white"></i>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">계산기</span>
             </div>
 
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('calendar')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-red-400 to-red-600 flex items-center justify-center shadow-lg relative group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('calendar')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-red-400 to-red-600 flex items-center justify-center shadow-lg relative group-hover:scale-105 transition-transform">
                     <div class="absolute top-1 w-full text-center text-[10px] font-bold text-white/80">오늘</div>
                     <div class="text-2xl font-black text-white mt-2" id="cal-icon-date">1</div>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">캘린더</span>
             </div>
 
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('weather')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-sky-400 to-blue-500 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('weather')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-sky-400 to-blue-500 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
                     <i class="ph-fill ph-cloud-sun text-3xl text-white"></i>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">날씨</span>
             </div>
 
-            <div class="flex flex-col items-center gap-2 touch-target group" onclick="openApp('settings')">
-                <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-gray-500 to-gray-700 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <div class="flex flex-col items-center gap-1 sm:gap-2 touch-target group" onclick="openApp('settings')">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-gray-500 to-gray-700 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
                     <i class="ph-fill ph-gear text-3xl text-white"></i>
                 </div>
                 <span class="text-xs font-medium drop-shadow-md">설정</span>
@@ -284,8 +284,9 @@
                     <i class="ph-fill ph-music-notes text-7xl text-white/50"></i>
                     <div class="absolute inset-0 bg-gradient-to-tr from-nexus-cyan/30 to-purple-500/30 mix-blend-overlay"></div>
                 </div>
-                <h2 class="text-3xl font-bold mb-1" id="music-title">Beethoven: Symphony No.5</h2>
-                <p class="text-gray-400 mb-8" id="music-artist">Classical Masterpieces</p>
+                <h2 class="text-3xl font-bold mb-1" id="music-title">네온 드라이브</h2>
+                <p class="text-gray-400 mb-3" id="music-artist">NEXUS 신스웨이브</p>
+                <p id="music-status" class="text-xs mb-6 text-nexus-cyan/80">곡을 준비하는 중…</p>
                 
                 <div class="w-full max-w-md mb-8">
                     <div class="flex justify-between text-sm text-gray-400 mb-2 font-mono">
@@ -303,8 +304,7 @@
                     <button class="touch-target text-white hover:text-nexus-cyan" onclick="nextMusic()"><i class="ph-fill ph-skip-forward-circle text-6xl"></i></button>
                 </div>
             </div>
-            <!-- Audio Element -->
-            <audio id="audio-player"></audio>
+            <!-- 외부 음원 없음: 브라우저가 Web Audio로 곡을 합성해 재생한다 -->
         </div>
 
         <!-- 앱 3: Camera & Gallery -->
@@ -423,17 +423,18 @@
 
         <!-- 앱 9: Weather -->
         <div id="app-weather" class="app-window flex flex-col bg-gradient-to-b from-sky-400 to-blue-600 text-white">
-            <div class="flex-1 flex flex-col items-center justify-center p-8">
-                <h2 class="text-4xl font-light mb-2">대한민국 서울특별시</h2>
-                <p class="text-xl opacity-80 mb-12">현재 날씨</p>
-                <i class="ph-fill ph-sun text-[150px] text-yellow-300 drop-shadow-2xl mb-8 spin-slow"></i>
-                <h1 class="text-[120px] font-thin leading-none tracking-tighter">22°</h1>
-                <p class="text-2xl font-medium mt-4">맑음</p>
-                <div class="flex gap-8 mt-12 bg-black/20 p-6 rounded-3xl backdrop-blur-md">
-                    <div class="text-center"><p class="opacity-70 text-sm mb-1">습도</p><p class="text-xl font-bold">45%</p></div>
-                    <div class="text-center"><p class="opacity-70 text-sm mb-1">바람</p><p class="text-xl font-bold">3m/s</p></div>
-                    <div class="text-center"><p class="opacity-70 text-sm mb-1">체감</p><p class="text-xl font-bold">23°</p></div>
+            <div class="flex-1 flex flex-col items-center justify-center p-6 sm:p-8 overflow-y-auto">
+                <h2 id="wx-place" class="text-3xl sm:text-4xl font-light mb-1">아산시 · 배방읍 기준</h2>
+                <p id="wx-updated" class="text-lg opacity-80 mb-6">현재 날씨 · 불러오는 중…</p>
+                <i id="wx-icon" class="ph-fill ph-sun text-[130px] text-yellow-300 drop-shadow-2xl mb-4 spin-slow"></i>
+                <h1 id="wx-temp" class="text-[96px] sm:text-[120px] font-thin leading-none tracking-tighter">--°</h1>
+                <p id="wx-desc" class="text-2xl font-medium mt-2">—</p>
+                <div class="flex gap-6 sm:gap-8 mt-8 bg-black/20 p-6 rounded-3xl backdrop-blur-md">
+                    <div class="text-center"><p class="opacity-70 text-sm mb-1">습도</p><p id="wx-hum" class="text-xl font-bold">--%</p></div>
+                    <div class="text-center"><p class="opacity-70 text-sm mb-1">바람</p><p id="wx-wind" class="text-xl font-bold">--</p></div>
+                    <div class="text-center"><p class="opacity-70 text-sm mb-1">체감</p><p id="wx-feels" class="text-xl font-bold">--°</p></div>
                 </div>
+                <div id="wx-forecast" class="flex flex-wrap justify-center gap-3 mt-6 mb-20"></div>
             </div>
         </div>
 
@@ -521,6 +522,8 @@
             setInterval(updateTime, 1000);
             renderCalendar();
             refreshAiKeyUi();
+            loadWeather();
+            setInterval(loadWeather, 900000); // 15분마다 갱신
             
             // 부팅 애니메이션 후 로그인 표시
             setTimeout(() => {
@@ -789,71 +792,364 @@
             chatBox.scrollTop = chatBox.scrollHeight;
         }
 
-        // --- 4. 진짜 음악 플레이어 ---
-        const playlist = [
-            { title: "Symphony No. 5", artist: "Beethoven", src: "https://upload.wikimedia.org/wikipedia/commons/2/21/Beethoven_-_Symphony_No_5%2C_Mvt_1.ogg" },
-            { title: "Dance of the Sugar Plum Fairy", artist: "Tchaikovsky", src: "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tchaikovsky_-_Dance_of_the_Sugar_Plum_Fairy.ogg" },
-            { title: "Moonlight Sonata", artist: "Beethoven", src: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Beethoven_-_Piano_Sonata_14_-_1._Adagio_sostenuto.ogg" }
+        // --- 4. 음악: 외부 음원 없이 브라우저가 직접 합성하는 신스 플레이어 ---
+        // 예전엔 위키미디어 ogg를 <audio>로 틀었지만 첫 곡이 ERR_BLOCKED_BY_ORB로 막혀
+        // 재생 버튼을 눌러도 조용했다. 지금은 Web Audio(오프라인 렌더링)로 곡을 만들어
+        // 네트워크 요청 없이 재생하므로 차단·CORS·404 문제가 원천적으로 없다.
+        const TRACKS = [
+            { title: '네온 드라이브', artist: 'NEXUS 신스웨이브', bpm: 84, bars: 16, padWave: 'sawtooth', arpWave: 'triangle', drums: 'sync',
+              prog: [[57, 60, 64, 67], [55, 59, 62, 65], [53, 57, 60, 64], [52, 55, 59, 62]] },
+            { title: '밤의 서재', artist: 'NEXUS 로파이 피아노', bpm: 68, bars: 12, padWave: 'triangle', arpWave: 'sine', drums: 'soft',
+              prog: [[48, 55, 59, 64], [45, 52, 55, 60], [50, 57, 60, 65], [43, 50, 55, 58]] },
+            { title: '새벽의 파형', artist: 'NEXUS 앰비언트', bpm: 62, bars: 10, padWave: 'sine', arpWave: 'sine', drums: 'vinyl',
+              prog: [[41, 48, 52, 55], [43, 50, 53, 57], [46, 53, 57, 60], [45, 52, 55, 59]] }
         ];
-        let currentTrack = 0;
-        const audio = document.getElementById('audio-player');
-        
+        const SYNTH_SR = 22050;
+        let actx = null, masterBus = null, analyser = null, sourceNode = null;
+        const trackBuffers = {};
+        const trackPending = {};
+        let currentTrack = 0, isPlaying = false, playOffset = 0, ctxStartedAt = 0, progressTimer = null;
+        let renderState = 'idle', audioLastError = '';
+
+        const midiToHz = m => 440 * Math.pow(2, (m - 69) / 12);
+        const trackSeconds = t => t.bars * 4 * 60 / t.bpm;
+
+        function makeNoiseBuffer(ctx, seconds) {
+            const buf = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * seconds), ctx.sampleRate);
+            const data = buf.getChannelData(0);
+            for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
+            return buf;
+        }
+
+        // 한 곡을 오프라인 오디오로 렌더링해 AudioBuffer로 만든다(외부 요청 0회).
+        async function renderTrack(t) {
+            const beat = 60 / t.bpm;
+            const bar = beat * 4;
+            const total = trackSeconds(t);
+            const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+            const ctx = new OAC(2, Math.ceil(total * SYNTH_SR), SYNTH_SR);
+
+            const master = ctx.createGain();
+            master.gain.value = 0.85;
+            const limiter = ctx.createDynamicsCompressor();
+            limiter.threshold.value = -12; limiter.knee.value = 12; limiter.ratio.value = 4;
+            limiter.attack.value = 0.004; limiter.release.value = 0.18;
+            master.connect(limiter);
+            limiter.connect(ctx.destination);
+
+            const noise = makeNoiseBuffer(ctx, 1);
+            const voice = (start, dur, freq, type, peak) => {
+                const osc = ctx.createOscillator();
+                osc.type = type;
+                osc.frequency.value = freq;
+                const g = ctx.createGain();
+                g.gain.setValueAtTime(0.0001, start);
+                g.gain.exponentialRampToValueAtTime(Math.max(peak, 0.0002), start + Math.min(0.3, dur * 0.3));
+                g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+                osc.connect(g);
+                g.connect(master);
+                osc.start(start);
+                osc.stop(start + dur + 0.05);
+            };
+
+            for (let b = 0; b < t.bars; b++) {
+                const chord = t.prog[b % t.prog.length];
+                const at = b * bar;
+                chord.forEach((m, i) => voice(at, bar * 0.97, midiToHz(m), t.padWave, 0.05 / (i * 0.3 + 1)));
+                for (let s = 0; s < 8; s++) {
+                    const step = at + s * beat / 2;
+                    voice(step, beat * 0.4, midiToHz(chord[s % chord.length] + 12), t.arpWave, 0.032);
+                }
+            }
+
+            const kick = (at, gain) => {
+                const osc = ctx.createOscillator();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(130, at);
+                osc.frequency.exponentialRampToValueAtTime(44, at + 0.16);
+                const g = ctx.createGain();
+                g.gain.setValueAtTime(gain, at);
+                g.gain.exponentialRampToValueAtTime(0.0001, at + 0.32);
+                osc.connect(g);
+                g.connect(master);
+                osc.start(at);
+                osc.stop(at + 0.38);
+            };
+            const hat = (at, gain) => {
+                const src = ctx.createBufferSource();
+                src.buffer = noise;
+                const hp = ctx.createBiquadFilter();
+                hp.type = 'highpass';
+                hp.frequency.value = 7200;
+                const g = ctx.createGain();
+                g.gain.setValueAtTime(gain, at);
+                g.gain.exponentialRampToValueAtTime(0.0001, at + 0.045);
+                src.connect(hp); hp.connect(g); g.connect(master);
+                src.start(at); src.stop(at + 0.08);
+            };
+            const snare = (at, gain) => {
+                const src = ctx.createBufferSource();
+                src.buffer = noise;
+                const bp = ctx.createBiquadFilter();
+                bp.type = 'bandpass';
+                bp.frequency.value = 1800;
+                bp.Q.value = 0.8;
+                const g = ctx.createGain();
+                g.gain.setValueAtTime(gain, at);
+                g.gain.exponentialRampToValueAtTime(0.0001, at + 0.13);
+                src.connect(bp); bp.connect(g); g.connect(master);
+                src.start(at); src.stop(at + 0.2);
+            };
+
+            for (let b = 0; b < t.bars; b++) {
+                for (let k = 0; k < 4; k++) {
+                    const at = b * bar + k * beat;
+                    if (t.drums === 'sync') {
+                        if (k % 2 === 0) kick(at, 0.5);
+                        if (k % 2 === 1) snare(at, 0.15);
+                        hat(at + beat / 2, 0.085);
+                    } else if (t.drums === 'soft') {
+                        if (k === 0) kick(at, 0.3);
+                        if (k === 2) snare(at, 0.09);
+                        hat(at + beat / 2, 0.045);
+                    } else {
+                        if (k === 0) kick(at, 0.22);
+                        hat(at + beat / 2, 0.035);
+                    }
+                }
+            }
+
+            const hiss = ctx.createBufferSource();
+            hiss.buffer = makeNoiseBuffer(ctx, Math.min(total, 6));
+            hiss.loop = true;
+            const hp2 = ctx.createBiquadFilter();
+            hp2.type = 'highpass';
+            hp2.frequency.value = 2400;
+            const hissGain = ctx.createGain();
+            hissGain.gain.value = 0.011;
+            hiss.connect(hp2); hp2.connect(hissGain); hissGain.connect(master);
+            hiss.start(0); hiss.stop(total);
+
+            return await ctx.startRendering();
+        }
+
+        function getAudioContext() {
+            if (!actx) {
+                const AC = window.AudioContext || window.webkitAudioContext;
+                actx = new AC();
+                masterBus = actx.createGain();
+                masterBus.gain.value = 0.9;
+                analyser = actx.createAnalyser();
+                analyser.fftSize = 2048;
+                masterBus.connect(analyser);
+                analyser.connect(actx.destination);
+            }
+            return actx;
+        }
+
+        function setMusicStatus(text, isError) {
+            const el = document.getElementById('music-status');
+            if (!el) return;
+            el.textContent = text;
+            el.className = 'text-xs mb-6 ' + (isError ? 'text-red-400' : 'text-nexus-cyan/80');
+        }
+
+        function ensureTrack(i) {
+            if (trackBuffers[i]) return Promise.resolve(trackBuffers[i]);
+            if (!trackPending[i]) {
+                renderState = 'rendering';
+                trackPending[i] = renderTrack(TRACKS[i]).then(buf => {
+                    trackBuffers[i] = buf;
+                    renderState = 'ready';
+                    delete trackPending[i];
+                    return buf;
+                }).catch(err => {
+                    renderState = 'error';
+                    audioLastError = String((err && err.message) || err);
+                    delete trackPending[i];
+                    throw err;
+                });
+            }
+            return trackPending[i];
+        }
+
+        function stopSource() {
+            if (!sourceNode) return;
+            try { sourceNode.onended = null; sourceNode.stop(); } catch (e) { /* 이미 멈춤 */ }
+            try { sourceNode.disconnect(); } catch (e) { /* 이미 끊김 */ }
+            sourceNode = null;
+        }
+
+        function trackDuration(i) {
+            const buf = trackBuffers[i];
+            return buf ? buf.duration : trackSeconds(TRACKS[i]);
+        }
+
+        function currentPosition() {
+            const dur = trackDuration(currentTrack);
+            if (isPlaying && actx) return (playOffset + (actx.currentTime - ctxStartedAt)) % dur;
+            return playOffset % dur;
+        }
+
+        function paintProgress() {
+            const dur = trackDuration(currentTrack);
+            const pos = Math.min(currentPosition(), dur);
+            document.getElementById('music-progress').style.width = (dur ? (pos / dur) * 100 : 0) + '%';
+            document.getElementById('music-curr').textContent = formatTime(pos);
+            document.getElementById('music-dur').textContent = formatTime(dur);
+        }
+
+        function startProgressLoop() {
+            if (progressTimer) cancelAnimationFrame(progressTimer);
+            const loop = () => {
+                paintProgress();
+                if (isPlaying) progressTimer = requestAnimationFrame(loop);
+            };
+            loop();
+        }
+
+        function setPlayIcon(playing) {
+            const btn = document.getElementById('play-btn');
+            if (!btn) return;
+            btn.classList.remove('ph-play-circle', 'ph-pause-circle');
+            btn.classList.add(playing ? 'ph-pause-circle' : 'ph-play-circle');
+        }
+
         function loadMusic(index) {
-            const track = playlist[index];
-            audio.src = track.src;
+            currentTrack = (index + TRACKS.length) % TRACKS.length;
+            const track = TRACKS[currentTrack];
             document.getElementById('music-title').textContent = track.title;
             document.getElementById('music-artist').textContent = track.artist;
-            document.getElementById('music-progress').style.width = '0%';
-            document.getElementById('music-curr').textContent = '00:00';
-            
-            // 아트웍 색상 랜덤 변경 효과
-            const colors = ['from-nexus-cyan/30', 'from-rose-500/30', 'from-yellow-400/30', 'from-green-500/30'];
-            document.querySelector('#music-art div').className = `absolute inset-0 bg-gradient-to-tr ${colors[index%colors.length]} to-purple-500/30 mix-blend-overlay`;
+            const colors = ['from-nexus-cyan/30', 'from-rose-500/30', 'from-emerald-400/30'];
+            const art = document.querySelector('#music-art div');
+            if (art) art.className = `absolute inset-0 bg-gradient-to-tr ${colors[currentTrack % colors.length]} to-purple-500/30 mix-blend-overlay`;
+            playOffset = 0;
+            paintProgress();
+            if (trackBuffers[currentTrack]) {
+                setMusicStatus('준비됨 · 재생 버튼을 누르면 바로 소리가 나요');
+            } else {
+                setMusicStatus('이 브라우저에서 곡을 합성하는 중…(약 1초)');
+                ensureTrack(currentTrack).then(() => {
+                    setMusicStatus('준비됨 · 재생 버튼을 누르면 바로 소리가 나요');
+                    paintProgress();
+                }).catch(() => setMusicStatus('곡 합성에 실패했어요: ' + audioLastError, true));
+            }
         }
-        loadMusic(0);
+
+        async function startPlayback(offset) {
+            try {
+                const ctx = getAudioContext();
+                if (ctx.state === 'suspended') await ctx.resume();
+                setMusicStatus('곡을 준비하는 중…');
+                const buf = await ensureTrack(currentTrack);
+                stopSource();
+                sourceNode = ctx.createBufferSource();
+                sourceNode.buffer = buf;
+                sourceNode.connect(masterBus);
+                playOffset = Math.max(0, offset || 0) % buf.duration;
+                sourceNode.start(0, playOffset);
+                sourceNode.onended = () => {
+                    if (!isPlaying) return;
+                    isPlaying = false;
+                    loadMusic(currentTrack + 1);
+                    startPlayback(0);
+                };
+                ctxStartedAt = ctx.currentTime;
+                isPlaying = true;
+                setPlayIcon(true);
+                setMusicStatus(`재생 중 · ${TRACKS[currentTrack].title} (브라우저 합성 음원)`);
+                startProgressLoop();
+            } catch (err) {
+                audioLastError = String((err && err.message) || err);
+                isPlaying = false;
+                setPlayIcon(false);
+                setMusicStatus('재생을 시작하지 못했어요: ' + audioLastError, true);
+            }
+        }
+
+        function pauseMusic() {
+            if (!isPlaying) return;
+            playOffset = currentPosition();
+            isPlaying = false;
+            stopSource();
+            setPlayIcon(false);
+            setMusicStatus('일시정지 · 다시 누르면 이어서 재생');
+            paintProgress();
+        }
 
         function togglePlay() {
-            if (audio.paused) {
-                audio.play();
-                document.getElementById('play-btn').classList.replace('ph-play-circle', 'ph-pause-circle');
+            if (isPlaying) {
+                pauseMusic();
             } else {
-                audio.pause();
-                document.getElementById('play-btn').classList.replace('ph-pause-circle', 'ph-play-circle');
+                startPlayback(playOffset);
             }
-        }
-        function nextMusic() {
-            currentTrack = (currentTrack + 1) % playlist.length;
-            loadMusic(currentTrack);
-            togglePlay();
-        }
-        function prevMusic() {
-            currentTrack = (currentTrack - 1 + playlist.length) % playlist.length;
-            loadMusic(currentTrack);
-            togglePlay();
         }
 
-        audio.addEventListener('timeupdate', () => {
-            if(audio.duration) {
-                const percent = (audio.currentTime / audio.duration) * 100;
-                document.getElementById('music-progress').style.width = `${percent}%`;
-                document.getElementById('music-curr').textContent = formatTime(audio.currentTime);
-                document.getElementById('music-dur').textContent = formatTime(audio.duration);
-            }
-        });
-        audio.addEventListener('ended', nextMusic);
+        function nextMusic() {
+            const wasPlaying = isPlaying;
+            if (wasPlaying) pauseMusic();
+            loadMusic(currentTrack + 1);
+            if (wasPlaying) startPlayback(0);
+        }
+
+        function prevMusic() {
+            const wasPlaying = isPlaying;
+            if (wasPlaying) pauseMusic();
+            loadMusic(currentTrack - 1);
+            if (wasPlaying) startPlayback(0);
+        }
 
         function seekMusic(e) {
             const bg = document.getElementById('music-progress-bg');
-            const clickX = e.offsetX;
-            const width = bg.clientWidth;
-            audio.currentTime = (clickX / width) * audio.duration;
+            const rect = bg.getBoundingClientRect();
+            const ratio = Math.min(1, Math.max(0, (e.clientX - rect.left) / rect.width));
+            playOffset = ratio * trackDuration(currentTrack);
+            if (isPlaying) startPlayback(playOffset);
+            else paintProgress();
         }
 
         function formatTime(sec) {
-            const m = Math.floor(sec / 60);
-            const s = Math.floor(sec % 60);
+            const safe = Number.isFinite(sec) && sec > 0 ? sec : 0;
+            const m = Math.floor(safe / 60);
+            const s = Math.floor(safe % 60);
             return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
         }
+
+        function bufferPeak(buf) {
+            let peak = 0;
+            for (let c = 0; c < buf.numberOfChannels; c++) {
+                const data = buf.getChannelData(c);
+                for (let i = 0; i < data.length; i += 89) peak = Math.max(peak, Math.abs(data[i]));
+            }
+            return Math.round(peak * 1000) / 1000;
+        }
+
+        // 검증용 손잡이(화면에는 보이지 않음)
+        window.NEXUS_AUDIO = {
+            get playing() { return isPlaying; },
+            get track() { return TRACKS[currentTrack].title; },
+            get position() { return currentPosition(); },
+            get duration() { return trackDuration(currentTrack); },
+            get state() { return renderState; },
+            get error() { return audioLastError; },
+            level() {
+                if (!analyser) return 0;
+                const arr = new Float32Array(analyser.fftSize);
+                analyser.getFloatTimeDomainData(arr);
+                let sum = 0;
+                for (let i = 0; i < arr.length; i++) sum += arr[i] * arr[i];
+                return Math.sqrt(sum / arr.length);
+            },
+            buffers() {
+                return Object.keys(trackBuffers).map(k => ({
+                    index: Number(k),
+                    seconds: Math.round(trackBuffers[k].duration * 10) / 10,
+                    peak: bufferPeak(trackBuffers[k])
+                }));
+            }
+        };
+
+        loadMusic(0);
 
         // --- 5. 안전한 카메라 & 갤러리 ---
         let stream = null;
@@ -1010,6 +1306,139 @@
                 grid.innerHTML += `<div class="p-2"><div class="${isToday}">${i}</div></div>`;
             }
         }
+
+        // --- 8.5 날씨: 아산시 실시간(Open-Meteo, 키 없이 무료) ---
+        // 예전엔 "서울 22°"가 하드코딩돼 있었다. 지금은 공개 API에서 지금 날씨와
+        // 3일 예보를 받아 위젯·날씨 앱에 동시에 반영하고, 실패하면 저장값→안내로 내려간다.
+        // 좌표는 시 단위(아산시청 근처)만 쓴다: 집 위치가 공개 저장소에 남지 않게.
+        const WEATHER_PLACE = '아산시';
+        const WEATHER_LAT = 36.79;
+        const WEATHER_LON = 127.00;
+        const WEATHER_CACHE_KEY = 'nexus_weather_cache_v1';
+
+        function weatherInfo(code, isDay) {
+            const map = {
+                0: ['맑음', isDay ? 'ph-sun' : 'ph-moon'],
+                1: ['대체로 맑음', isDay ? 'ph-sun' : 'ph-moon'],
+                2: ['구름 조금', 'ph-cloud-sun'],
+                3: ['흐림', 'ph-cloud'],
+                45: ['안개', 'ph-cloud-fog'],
+                48: ['서리 안개', 'ph-cloud-fog'],
+                51: ['약한 이슬비', 'ph-drop'],
+                53: ['이슬비', 'ph-drop'],
+                55: ['강한 이슬비', 'ph-drop'],
+                56: ['어는 이슬비', 'ph-drop'],
+                57: ['어는 이슬비', 'ph-drop'],
+                61: ['약한 비', 'ph-cloud-rain'],
+                63: ['비', 'ph-cloud-rain'],
+                65: ['강한 비', 'ph-cloud-rain'],
+                66: ['어는 비', 'ph-cloud-rain'],
+                67: ['어는 비', 'ph-cloud-rain'],
+                71: ['약한 눈', 'ph-cloud-snow'],
+                73: ['눈', 'ph-cloud-snow'],
+                75: ['많은 눈', 'ph-cloud-snow'],
+                77: ['싸락눈', 'ph-snowflake'],
+                80: ['약한 소나기', 'ph-cloud-rain'],
+                81: ['소나기', 'ph-cloud-rain'],
+                82: ['강한 소나기', 'ph-cloud-rain'],
+                85: ['소나기 눈', 'ph-cloud-snow'],
+                86: ['많은 소나기 눈', 'ph-cloud-snow'],
+                95: ['뇌우', 'ph-cloud-lightning'],
+                96: ['우박 동반 뇌우', 'ph-cloud-lightning'],
+                99: ['우박 동반 뇌우', 'ph-cloud-lightning']
+            };
+            const hit = map[code] || ['날씨 정보 없음', 'ph-cloud'];
+            return { label: hit[0], icon: hit[1] };
+        }
+
+        function setText(id, text) {
+            const el = document.getElementById(id);
+            if (el) el.textContent = text;
+        }
+
+        function setIcon(id, icon, sizeClass) {
+            const el = document.getElementById(id);
+            if (el) el.className = `ph-fill ${icon} ${sizeClass}`;
+        }
+
+        function renderWeather(data, sourceLabel) {
+            const cur = data.current || {};
+            const isDay = cur.is_day !== 0;
+            const info = weatherInfo(cur.weather_code, isDay);
+            const temp = Math.round(cur.temperature_2m);
+            const feels = Math.round(cur.apparent_temperature);
+            const hum = Math.round(cur.relative_humidity_2m);
+            const wind = Math.round(cur.wind_speed_10m * 10) / 10;
+
+            setText('widget-weather-temp', temp + '°');
+            setText('widget-weather-desc', `${WEATHER_PLACE}, ${info.label}`);
+            setIcon('widget-weather-icon', info.icon, 'text-6xl ' + (isDay ? 'text-yellow-400' : 'text-indigo-300'));
+
+            setText('wx-place', WEATHER_PLACE + ' · 배방읍 기준');
+            setText('wx-updated', `현재 날씨 · ${sourceLabel}`);
+            setIcon('wx-icon', info.icon, 'text-[130px] text-yellow-300 drop-shadow-2xl mb-4' + (info.icon === 'ph-sun' ? ' spin-slow' : ''));
+            setText('wx-temp', temp + '°');
+            setText('wx-desc', info.label);
+            setText('wx-hum', hum + '%');
+            setText('wx-wind', wind + 'm/s');
+            setText('wx-feels', feels + '°');
+
+            const fc = document.getElementById('wx-forecast');
+            if (fc && data.daily && Array.isArray(data.daily.time)) {
+                const dayNames = ['일', '월', '화', '수', '목', '금', '토'];
+                fc.innerHTML = data.daily.time.slice(0, 4).map((iso, i) => {
+                    const d = new Date(iso + 'T12:00:00');
+                    const label = i === 0 ? '오늘' : dayNames[d.getDay()] + '요일';
+                    const dayInfo = weatherInfo(data.daily.weather_code[i], true);
+                    const hi = Math.round(data.daily.temperature_2m_max[i]);
+                    const lo = Math.round(data.daily.temperature_2m_min[i]);
+                    return `<div class="text-center bg-black/20 rounded-2xl px-4 py-3 backdrop-blur-md min-w-[76px]">
+                        <p class="text-xs opacity-80 mb-1">${label}</p>
+                        <i class="ph-fill ${dayInfo.icon} text-2xl"></i>
+                        <p class="text-sm font-bold mt-1">${hi}° <span class="opacity-60 font-normal">${lo}°</span></p>
+                    </div>`;
+                }).join('');
+            }
+
+            window.NEXUS_WEATHER = {
+                ok: true, place: WEATHER_PLACE, temp, desc: info.label, feels, humidity: hum,
+                wind, source: sourceLabel, at: new Date().toISOString(),
+                dailyHigh: data.daily ? Math.round(data.daily.temperature_2m_max[0]) : null
+            };
+        }
+
+        function renderWeatherError(message) {
+            setText('widget-weather-temp', '--°');
+            setText('widget-weather-desc', WEATHER_PLACE + ' · 확인 실패');
+            setText('wx-updated', '날씨를 불러오지 못했어요');
+            setText('wx-temp', '--°');
+            setText('wx-desc', message);
+            window.NEXUS_WEATHER = { ok: false, error: message, at: new Date().toISOString() };
+        }
+
+        async function loadWeather() {
+            const url = `https://api.open-meteo.com/v1/forecast?latitude=${WEATHER_LAT}&longitude=${WEATHER_LON}`
+                + '&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,is_day'
+                + '&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FSeoul&forecast_days=4';
+            try {
+                const res = await fetch(url, { cache: 'no-store' });
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                const data = await res.json();
+                if (!data || !data.current) throw new Error('응답에 current가 없음');
+                try { localStorage.setItem(WEATHER_CACHE_KEY, JSON.stringify({ data, at: Date.now() })); } catch (e) { /* 저장 불가 */ }
+                renderWeather(data, '지금');
+            } catch (err) {
+                let cached = null;
+                try { cached = JSON.parse(localStorage.getItem(WEATHER_CACHE_KEY) || 'null'); } catch (e) { cached = null; }
+                if (cached && cached.data && cached.data.current) {
+                    const when = new Date(cached.at).toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' });
+                    renderWeather(cached.data, `저장된 값 ${when}`);
+                    return;
+                }
+                renderWeatherError('인터넷 연결을 확인한 뒤 다시 열어 주세요.');
+            }
+        }
+        window.NEXUS_WEATHER_REFRESH = loadWeather;
 
         // --- 9. 위키백과 검색 ---
         async function searchWiki() {
